@@ -1,0 +1,13 @@
+body { color: white; background: #003366; font-family: sans-serif; }
+h1 { color: #FFCC00; font-size: 180%; }
+h2 { color: #00FFFF; }
+p { text-align: center; }
+a { color: #00FFFF; }
+a:visited { color: white; }
+a:hover { color: black; background: white; }
+table { border: 2px solid #FFCC00; }
+tr { background: #006699; }
+th { background: #FF6600; padding: 8px; }
+td { padding: 8px; }
+em { color: #FFCC00; font-style: normal; font-size: 150%; }
+p.qq span.zz { color: #FFCC00; font-style: italic; }

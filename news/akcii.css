@@ -1,0 +1,13 @@
+body { color: #330033; background: rgb(255,240,200); font-family: serif; }
+div.logo { background: url(../volna.png) repeat-x; padding: 20px; border: 1px solid blue; }
+h1 { color: white; }
+h2 { color: red; }
+h3 { color: green; }
+h4 { color: blue; }
+p { font-size: 120%; }
+strong { color: red; font-size: 130%; }
+img { border: 2px solid red; }
+a { color: #FF6600; }
+a:visited { color: green; }
+a:hover { color: white; background: red; }
+.box { border: 3px solid red; background: white; padding: 10px; margin: 20px; text-align: center; }
